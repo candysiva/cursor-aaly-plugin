@@ -68,14 +68,16 @@ A Bearer API key from [https://app.aaly.io](https://app.aaly.io) is available on
 After you are connected, tell your agent what you want to build. Paste this:
 
 ```
-Ask me what I want to build. Use AALY so I end up with a real product I can open, sign into, and share. Show me the live link. Then ask what to add next.
+Build an app for <idea> using AALY
 ```
 
-Your agent will ask for the idea first. If you are stuck, it can start from a helpdesk, booking, or billing product and grow it with you.
+Example: `Build a helpdesk app using AALY`
+
+The agent builds the app, publishes it, and gives you a live link on `https://<name>.aaly.cloud`.
 
 ## What AALY gives your agent
 
-Your agent creates a project and the data model for your product, and AALY serves live API endpoints for that data. It can add custom endpoints and server-side functions, deploy that logic, and read request and function logs when something needs attention. It generates an OpenAPI spec for the project; the server URL in that spec is the live API your product uses. People sign up and use the app through that API.
+Your agent creates the project and publishes a hosted, live app: backend, sign-in, and hosting on `https://<name>.aaly.cloud`.
 
 ## Cursor plugin
 
