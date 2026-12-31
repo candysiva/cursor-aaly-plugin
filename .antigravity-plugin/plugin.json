@@ -3,19 +3,20 @@
   "name": "aaly",
   "displayName": "AALY",
   "version": "1.0.4",
-  "description": "Build and host full-stack apps with your coding agent: backend, sign-in and hosting, with no AI credits.",
-  "logo": "assets/logo.svg",
+  "description": "Build and host full-stack apps with your coding agent. Backend, sign-in, hosting. No AI credits.",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Using AALY, build me a simple helpdesk with tickets, status and priority",
-    "Using AALY, plan a booking app for my studio and show me the plan first",
-    "Using AALY, continue my existing app"
+    "Build an app for client project tracking using AALY",
+    "Build an app for studio appointment booking using AALY",
+    "Build an app for inventory and order management using AALY"
   ],
   "author": {
     "name": "AALY",
+    "email": "support@aaly.io",
     "url": "https://aaly.io"
   },
-  "homepage": "https://aaly.io/docs",
+  "homepage": "https://aaly.io",
   "repository": "https://github.com/candysiva/cursor-aaly-plugin",
   "license": "MIT",
-  "keywords": ["full-stack", "hosting", "backend", "app builder", "mcp"]
+  "keywords": ["full-stack", "backend", "hosting", "mcp", "aaly"]
 }

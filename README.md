@@ -4,7 +4,7 @@ Build and host full-stack apps with your coding agent, no AI credits. Your idea 
 
 Connect Cursor, Claude or VS Code with Copilot to `https://mcp.aaly.io`. Your agent defines the backend instead of coding it (database, REST API, sign-in, files, notifications, Python Functions), writes the frontend, and publishes it to `https://<name>.aaly.cloud`. It follows a guided build: questions first, a plan you approve, every business rule tested with sample data, and a user guide at handover.
 
-Start with a helpdesk, a booking system or a client portal, and keep evolving the same app without breaking what already works.
+Keep evolving the same app without breaking what already works.
 
 ## Connect
 
@@ -71,7 +71,7 @@ After you are connected, tell your agent what you want to build. Paste this:
 Build an app for <idea> using AALY
 ```
 
-Example: `Build a helpdesk app using AALY`
+Example: `Build an app for client project tracking using AALY`
 
 The agent builds the app, publishes it, and gives you a live link on `https://<name>.aaly.cloud`.
 
@@ -105,6 +105,8 @@ gemini extensions install https://github.com/candysiva/cursor-aaly-plugin
 ```
 
 ### Antigravity
+
+Install the AALY plugin, then approve the browser sign-in when Antigravity opens it:
 
 ```bash
 agy plugin install https://github.com/candysiva/cursor-aaly-plugin

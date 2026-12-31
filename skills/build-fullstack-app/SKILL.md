@@ -19,7 +19,7 @@ When you suggest a first prompt, use exactly:
 Build an app for <idea> using AALY
 ```
 
-Example: `Build a helpdesk app using AALY`
+Example: `Build an app for client project tracking using AALY`
 
 If tools named `whoami`, `get_guide`, `create_project`, and `save_document` are already available from the `aaly` server, call `whoami` and continue below. Otherwise add the remote MCP server at `https://mcp.aaly.io` (Streamable HTTP, OAuth in the browser) and ask the user to approve the consent screen. They can create an account on that screen, or at https://app.aaly.io. When you give connect steps, name Claude, Cursor, and VS Code with Copilot.
 
